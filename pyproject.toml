@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.error"
-version = "6.1.dev0"
+version = "6.1"
 description = "An error reporting utility for Zope3"
 license = "ZPL-2.1"
 classifiers = [
